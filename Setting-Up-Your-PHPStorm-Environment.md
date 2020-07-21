@@ -20,3 +20,16 @@ Inside the settings, go to `Languages & Frameworks -> Style Sheets-> Stylelint` 
 Once on that screen, click the "Enable" option. If empty, add in path to the styelint in your node modules to the "Stylelint package" option. Click "Apply" and then "OK" to close the settings.
 
 Now, PHPStorm will show red lines under any area that Stylelint says is incorrect.
+
+## PHP Linting
+Popup Maker uses PHPCS to lint PHP to match best practices and WordPress Coding Standards. To integrate linting in PHP Storm, go to `File -> Settings` or push `CTRL + ALT + S`.
+
+Inside the settings, go to `Languages & Frameworks -> PHP -> Quality Tools` as shown in this image:
+
+![Settings screen for PHP Quality Tools](https://user-images.githubusercontent.com/9730040/88102247-39cf9280-cb6d-11ea-972f-e63dde9e0d28.png)
+
+Once on that screen, enable PHPCS. If empty, point the path to the PHPCS bin folder in the vendor folder. Click "Apply".
+
+From there, if you never had PHPCS enabled in PHP Storm before, you will want to go to `Editor -> Inspections -> PHP -> Quality Tools` to set the Coding Standard to "WordPress":
+
+![Editor Quality Tools Settings](https://user-images.githubusercontent.com/9730040/88102410-84e9a580-cb6d-11ea-9a78-fb31eaf2c18a.png)
