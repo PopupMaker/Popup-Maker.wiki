@@ -1,3 +1,5 @@
+## Editor Config
+Popup Maker uses [an editorconfig file](https://editorconfig.org) to help maintain consistent coding styles across developers. PHP Storm comes with the EditorConfig plugin bundled but you may need to ensure that it is enabled.
 
 ## JS Linting
 Popup Maker uses ESLint to lint all of our JS. To integrate our linting with PHPStorm, go to `File -> Settings` or push `CTRL + ALT + S`.
