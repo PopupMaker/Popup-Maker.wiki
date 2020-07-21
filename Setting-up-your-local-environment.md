@@ -13,7 +13,7 @@ To get started, run `npm install` to get the necessary dependencies.
 
 ### Composer
 
-Popup Maker uses a series of packages from Composer, including WooCommerce's Action Scheduler. To use Composer, you can [follow Composer's getting started guide](https://getcomposer.org/doc/00-intro.md).
+Popup Maker uses a series of packages from Composer, including WooCommerce's Action Scheduler and PHPCS. To use Composer, you can [follow Composer's getting started guide](https://getcomposer.org/doc/00-intro.md).
 
 To get started, you will need to run `composer install`.
 
