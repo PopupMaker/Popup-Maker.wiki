@@ -32,6 +32,6 @@ Inside the settings, go to `Languages & Frameworks -> PHP -> Quality Tools` as s
 
 Once on that screen, enable PHPCS. If empty, point the path to the PHPCS bin folder in the vendor folder. Click "Apply".
 
-From there, if you never had PHPCS enabled in PHP Storm before, you will want to go to `Editor -> Inspections -> PHP -> Quality Tools` to set the Coding Standard to "WordPress":
+From there, if you never had PHPCS enabled in PHP Storm before, you will want to go to `Editor -> Inspections -> PHP -> Quality Tools` to set the Coding Standard to "WordPress". While there, be sure to set the "Check files with extensions:" option to only "php" or it will also show PHP linting within your JS files which conflict with the warnings from ESLint.
 
-![Editor Quality Tools Settings](https://user-images.githubusercontent.com/9730040/88102410-84e9a580-cb6d-11ea-9a78-fb31eaf2c18a.png)
+![Editor Quality Tools Settings](https://user-images.githubusercontent.com/9730040/88203650-26c5cc80-cc18-11ea-8222-349b693567a8.png)
