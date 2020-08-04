@@ -6,26 +6,26 @@ Each popup is initialized separately already during page load. The following met
 ### PUM.getPopup
 Returns a valid popup even if you pass in a child of that popup.
 ```
-PUM.getPopup('#pum-123');
+PUM.getPopup('#pum-1');
 PUM.getPopup('#my-popup-form'); // Returns the parent popup of your form, or false if the form isn't in a popup.
 ```
 
 ### PUM.open
-Will open a popup with an ID # of 123, respectively.
+Will open a popup with an ID # of 1.
 ```
-PUM.open(123)
+PUM.open(1)
 ```
 
 ### PUM.close
-Will close a popup with an ID # of 123, respectively.
+Will close a popup with an ID # of 1.
 ```
-PUM.close(123)
+PUM.close(1)
 ```
 
 ### PUM.clearcookies
-Clears any Cookies attached to the popup with an ID # of 123.
+Clears any Cookies attached to the popup with an ID # of 1.
 ```
-PUM.clearCookies(123)
+PUM.clearCookies(1)
 ```
 
 ## Methods
