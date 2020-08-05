@@ -5,26 +5,26 @@ Each popup is initialized separately already during page load. The following met
 
 ### PUM.getPopup
 Returns a valid popup even if you pass in a child of that popup.
-```
+```javascript
 PUM.getPopup('#pum-1');
 PUM.getPopup('#my-popup-form'); // Returns the parent popup of your form, or false if the form isn't in a popup.
 ```
 
 ### PUM.open
 Will open a popup with an ID # of 1.
-```
+```javascript
 PUM.open(1)
 ```
 
 ### PUM.close
 Will close a popup with an ID # of 1.
-```
+```javascript
 PUM.close(1)
 ```
 
 ### PUM.clearcookies
 Clears any Cookies attached to the popup with an ID # of 1.
-```
+```javascript
 PUM.clearCookies(1)
 ```
 
@@ -32,37 +32,37 @@ PUM.clearCookies(1)
 
 ### open
 Open a popup, with an optional callback function.
-```
+```javascript
 jQuery('#pum-1').popmake('open', callback);
 ```
 
 ### close
 Close a popup
-```
+```javascript
 jQuery('#pum-1').popmake('close');
 ```
 
 ### reposition
 Reposition a popup to its starting location in the window, with an optional callback function.
-```
+```javascript
 jQuery('#pum-1').popmake('reposition', callback);
 ```
 
 ### retheme
 Retheme a popup, with an optional theme argument override.
-```
+```javascript
 jQuery('#pum-1').popmake('retheme', theme);
 ```
 
 ### animate
 Animate a popup with style and optional callback.
-```
+```javascript
 jQuery('#pum-1').popmake('animate', style, callback);
 ```
 
 ## Access Settings
 All of a popup's public settings are stored in the `data-popmake` attribute. This can be accessed using jQuery's .data() function.
-```
+```javascript
 // Get the settings for a specific popup.
 var settings = jQuery('#pum-1').data('popmake');
 
@@ -71,7 +71,7 @@ var settings = jQuery(this).data('popmake');
 ```
 
 All admin settings are stored in the meta key.
-```
+```javascript
 // The id of the popup. Useful for checking if a certain popup is loading to attach settings.
 settings.id;
 
@@ -112,7 +112,7 @@ Runs before repositioning the popup. Useful to change the position settings befo
 
 ### last_open_trigger
 Contains either reference to the original click trigger or a string of settings for the trigger used.
-```
+```javascript
 jQuery.fn.popmake.last_open_trigger;
 
 
