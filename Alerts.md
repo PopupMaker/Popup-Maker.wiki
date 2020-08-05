@@ -16,7 +16,10 @@ Within, there is the `pum_alert_list` which filters an array: https://github.com
 
 The `admin_notices` method then shows any alerts that need to be shown: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Alerts.php#L303
 
-Any action taken gets sent via AJAX to the `ajax_handler` method: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Alerts.php#L458. If JavaScript is not working, then it falls back on the `php_handler` method: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Alerts.php#L482
+As long as the user is using JavaScript and there are no errors, the alerts.js tracks actions taken and send them to the `ajax_handler` method:
+https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/general/plugins/alerts.js and https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Alerts.php#L458, respectively. 
+
+If JavaScript is not working, then it works via page reload and falls back on the `php_handler` method: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Alerts.php#L482
 
 Both of these continue to the `action_handler` method. If the action was to dismiss the alert, the value for when the alert should return, if ever, is stored in the user meta key `_pum_dismissed_alerts`. This method then fires off the `pum_alert_dismissed` hook which contains the code for the alert and the action taken by the user.
 
