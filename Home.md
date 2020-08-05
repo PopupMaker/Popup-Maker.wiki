@@ -5,6 +5,7 @@ This wiki is for anyone who is looking to contribute to or extend Popup Maker. I
 ## Getting Started
 We recommend starting with the [Setting up your local environment](https://github.com/PopupMaker/Popup-Maker/wiki/Setting-up-your-local-environment) page. From there, we have guides on setting up popular IDE's:
 1. [Setting Up Your PHPStorm Environment](https://github.com/PopupMaker/Popup-Maker/wiki/Setting-Up-Your-PHPStorm-Environment)
+2. [Review Popup Maker's gulp tasks](https://github.com/PopupMaker/Popup-Maker/wiki/Gulp-Tasks)
 
 ## Extending Popup Maker
 Once you are all set up, here are some recommended guides for understanding the systems within Popup Maker:
