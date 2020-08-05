@@ -6,6 +6,6 @@
         * [Setting Up Your PHPStorm Environment](https://github.com/PopupMaker/Popup-Maker/wiki/Setting-Up-Your-PHPStorm-Environment)
     * [Gulp Tasks](https://github.com/PopupMaker/Popup-Maker/wiki/Gulp-Tasks)
 * How Popup Maker Works
-    [Alerts](https://github.com/PopupMaker/Popup-Maker/wiki/Alerts)
+    * [Alerts](https://github.com/PopupMaker/Popup-Maker/wiki/Alerts)
 * Extending Popup Maker
     * [Popup Maker jQuery API](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-jQuery-API)
