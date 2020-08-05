@@ -8,9 +8,9 @@ We recommend starting with the [Setting up your local environment](https://githu
 2. [Review Popup Maker's gulp tasks](https://github.com/PopupMaker/Popup-Maker/wiki/Gulp-Tasks)
 
 ## How Popup Maker Works
-Once you are ready to dive into the code, here are some pages that explain how Popup Maker works:
+If you are looking to contribute to the code, here are some pages that explain how Popup Maker works:
 1. [Alerts](https://github.com/PopupMaker/Popup-Maker/wiki/Alerts)
 
 ## Extending Popup Maker
-Once you are all set up, here are some recommended guides for understanding the systems within Popup Maker:
+If you are looking to extend or build upon Popup Maker, here are some recommended guides for doing so:
 1. [Popup Maker jQuery API](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-jQuery-API)
