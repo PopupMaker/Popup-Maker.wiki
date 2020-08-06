@@ -17,7 +17,7 @@ For example:
 PUM_Utils_Logging::instance()->log( 'Some random error message' );
 ```
 
-All of those methods eventually lead to the `write_to_log` method. As long as the `PUM_DISABLE_LOGGING` is not defined or not set to true, the method will retrieve the contents of the log file, append the new message, and then save back to the log file.
+All of those methods eventually lead to the `write_to_log` method. As long as the `PUM_DISABLE_LOGGING` is not defined or not set to true, the method will retrieve the contents of the log file, append the new message, and then save back to the log file. The logged message will include a timestamp for when it was added.
 
 To retrieve the contents, we use the `get_log` method, and to clear the file we use `clear_log`.
 
