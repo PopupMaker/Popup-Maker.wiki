@@ -7,6 +7,8 @@ The alert system has built-in features that enable:
 4. Buttons to be displayed.
 5. Passing which action the user took back to the code.
 
+Looking to just add an alert? Refer to [our Adding An Alert page](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-An-Alert).
+
 ## How the system works
 Alerts are a filterable array that then gets parsed and displayed within the admin notice areas. If dismissible, a dismiss icon will also be present. Once dismissed, the alert will either: Be gone indefinitely or return after X time has passed depending on what values are passed to the array.
 
