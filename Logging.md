@@ -10,12 +10,16 @@ PUM_Utils_Logging::instance();
 
 The constructor calls the init method which prepares the filename and path. It additionally truncates the file if the file is larger than 1MB. https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Logging.php#L59
 
-Once created, writing a message to the log is handled by the `log`, `log_deprecated_notice`, or `log_unique` methods. https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Logging.php#L88
+Once created, writing a message to the log is handled by the `log` method. https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Utils/Logging.php#L88.
 
 For example:
 ```php
 PUM_Utils_Logging::instance()->log( 'Some random error message' );
 ```
+
+There is also the `log_unique` method which only adds the message if it does not already exist in the logs. Once checked, this calls the `log` method.
+
+Lastly, there is the `log_deprecated_notice` method which takes a function name, the version it was deprecated, and optionally the recommended replacement. Once the message is formatted, this calls the `log_unique` method.
 
 All of those methods eventually lead to the `write_to_log` method. As long as the `PUM_DISABLE_LOGGING` is not defined or not set to true, the method will retrieve the contents of the log file, append the new message, and then save back to the log file. The logged message will include a timestamp for when it was added.
 
