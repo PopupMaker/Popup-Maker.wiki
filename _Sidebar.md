@@ -9,3 +9,4 @@
     * [Alerts](https://github.com/PopupMaker/Popup-Maker/wiki/Alerts)
 * Extending Popup Maker
     * [Popup Maker jQuery API](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-jQuery-API)
+    * [Adding An Alert](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-An-Alert)
