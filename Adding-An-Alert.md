@@ -9,6 +9,8 @@ add_filter( 'pum_alert_list', 'my_new_alert_function' );
 
 Within your function, append an array to the passed array. Refer to our alert system docs for reference on what the keys do and which values they accept.
 
+Be sure to only enqueue the alert when it is needed. For example, if you have a flag or option that designates an error has occurred, check for that within your alerts function.
+
 ```php
 /**
 * Adds our new alert
@@ -17,6 +19,9 @@ Within your function, append an array to the passed array. Refer to our alert sy
 * @return array The registered alerts with our alert added.
 */
 function my_new_alert_function( $alerts ) {
+    if ( true == get_option( 'error_occurred', false ) ) { // Have your check for if you need to show the alert. If not, return $alerts early.
+        return $alerts;
+    }
     $alerts[] = array(
         'code'        => 'example_alert', // Unique ID for the alert.
         'type'        => 'info', // Type of alert. Controls styling of the alert.
