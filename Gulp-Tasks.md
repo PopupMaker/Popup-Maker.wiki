@@ -12,7 +12,7 @@ Our gulp files are divided into different categories of tasks and can be found [
 
 `gulp build` - Runs `prebuild` and then copies only deploy-ready files to a `/build` directory.
 
-`gulp package` - Generates a release zip from the `/build` directory.
+`gulp package` - Generates a release zip from the `/build` directory and places it into the `/releases` directory.
 
 `gulp release` - Runs `build` and `package` tasks.
 
