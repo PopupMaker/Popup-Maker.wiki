@@ -10,7 +10,7 @@ Our gulp files are divided into different categories of tasks and can be found [
 ### Package & Release Tasks
 `gulp prebuild` - Compiles and prepares all files. Runs `clean_all` followed by `js`, `css`, `cssrtl`, and `langpack`.
 
-`gulp build` - Copies only deploy-ready files to a `/build` directory.
+`gulp build` - Runs `prebuild` and then copies only deploy-ready files to a `/build` directory.
 
 `gulp package` - Generates a release zip from the `/build` directory.
 
