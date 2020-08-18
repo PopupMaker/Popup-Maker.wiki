@@ -11,6 +11,7 @@ We recommend starting with the [Setting up your local environment](https://githu
 If you are looking to contribute to the code, here are some pages that explain how Popup Maker works:
 1. [Alerts](https://github.com/PopupMaker/Popup-Maker/wiki/Alerts)
 2. [Logging](https://github.com/PopupMaker/Popup-Maker/wiki/Logging)
+3. [Triggers](https://github.com/PopupMaker/Popup-Maker/wiki/Triggers)
 
 ## Extending Popup Maker
 If you are looking to extend or build upon Popup Maker, here are some recommended guides for doing so:
