@@ -28,7 +28,21 @@ All trigger arrays will have the following keys:
 * `fields` - An array of settings of the trigger. Each key should match one of the settings tabs (such as `general`). Within each key should be array of PUM_Fields arrays.
 
 ## Triggers in the popup editor
-TODO
+When the popup editor is loaded, the `PUM_Admin_Popups::render_settings_meta_box` method is called: https://github.com/PopupMaker/Popup-Maker/blob/cf71d1c064c1fa6c37ce527150639fdc406b0051/classes/Admin/Popups.php#L157
+
+This sets up the JS object which includes triggers: `window.pum_popup_settings_editor.triggers`. https://github.com/PopupMaker/Popup-Maker/blob/cf71d1c064c1fa6c37ce527150639fdc406b0051/classes/Admin/Popups.php#L178
+
+Then, triggers.js sets up the Trigger table: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L306 and sets up the click event handlers for creating, editing, and removing triggers: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L359
+
+When the button to add a new trigger is clicked, trigger.js uses Popup Maker's template system (docs coming soon) to add the form to Popup Maker's modal system (docs coming soon). The template for the adding trigger modal is defined in `PUM_Admin_Templates` here: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Admin/Templates.php#L482
+
+Once the initial modal form is submitted, trigger.js adds a cookie, if selected: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L431
+
+Then, calls `triggers.template.form` which will show the selected trigger's settings: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L105
+
+Once that trigger's settings form is submitted, trigger.js will add the new trigger in the triggers table where the data is attached to hidden inputs for saving:https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L67 which uses the template system with the individual row being defined here: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Admin/Templates.php#L442
+
+The triggers are updated during the normal post save which Popup Maker hooks into with the `PUM_Admin_Popups::save` method to save the settings including triggers: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Admin/Popups.php#L272
 
 ## Triggering a popup
-TODO
+All of the default triggers are defined within 
