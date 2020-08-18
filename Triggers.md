@@ -1,4 +1,4 @@
-Popup Maker uses the trigger system to determine what should cause a popup to open. The core parts of this system are:
+Popup Maker uses the trigger system to determine what should cause a popup to open. If you are new to Popup Maker, you can [review our "What is a Trigger" documentation](https://docs.wppopupmaker.com/article/141-triggers) to understand what the triggers are. The core parts of this system are:
 
 1. [/classes/Triggers.php](https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Triggers.php) - Used to initialize and set up triggers
 2. [/assets/js/src/admin/popup-editor/plugins/triggers.js](https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js) - Used to handle adding triggers to a popup in the popup editor
@@ -38,11 +38,19 @@ When the button to add a new trigger is clicked, trigger.js uses Popup Maker's t
 
 Once the initial modal form is submitted, trigger.js adds a cookie, if selected: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L431
 
-Then, calls `triggers.template.form` which will show the selected trigger's settings: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L105
+Then, calls `triggers.template.form` which will show the selected trigger's settings as defined in the `tabs` and `fields` keys when registering the trigger: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L105
 
 Once that trigger's settings form is submitted, trigger.js will add the new trigger in the triggers table where the data is attached to hidden inputs for saving:https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/admin/popup-editor/plugins/triggers.js#L67 which uses the template system with the individual row being defined here: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Admin/Templates.php#L442
 
 The triggers are updated during the normal post save which Popup Maker hooks into with the `PUM_Admin_Popups::save` method to save the settings including triggers: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Admin/Popups.php#L272
 
 ## Triggering a popup
-All of the default triggers are defined within 
+All of the JS for the triggers are defined within the `$.fn.popmake.triggers` object where each key matches a registered trigger's `id`. The value assigned to the key is a function that accepts a `settings` parameter which are the settings edited in the popup editor when adding the trigger. Inside this function is where the JS for opening the popup occurs. For example, in the `auto_open` key, the function contains the `setTimeout()` code which includes a call to open the popup using `$popup.popmake('open');`.
+
+The default object is defined here: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/site/plugins/pum-triggers.js#L17
+
+Upon the `pumInit` event, pum-triggers.js cycles over the loaded popups to identify which triggers have been added to the triggers: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/site/plugins/pum-triggers.js#L150 
+
+For each trigger saved to a popup, it calls the `addTrigger` method which applies the trigger: https://github.com/PopupMaker/Popup-Maker/blob/master/assets/js/src/site/plugins/pum-triggers.js#L5
+
+For example, if a popup only has an `auto_open` trigger, when pum-triggers.js cycles over the popup, it will only identify the `auto_open` trigger and call `addTriggers` for it. The `addTriggers` will validate the trigger and then apply it calling its function.
