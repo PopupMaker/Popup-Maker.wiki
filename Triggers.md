@@ -13,7 +13,7 @@ All triggers can include settings which can be added to any of the trigger setti
 
 The `add_triggers` method can take an array of trigger arrays and pass it to the `add_trigger` method individually: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Triggers.php#L53
 
-The `register_triggers` method handles the default built-in triggers by preparing the trigger arrays and passing them to `add_triggers`: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Triggers.php#L147
+The `register_triggers` method handles the default built-in triggers by preparing the trigger arrays and passing them to `add_triggers`. To allow for extending and adding new triggers, the triggers array is passed through the `pum_registered_triggers` filter: https://github.com/PopupMaker/Popup-Maker/blob/master/classes/Triggers.php#L147
 
 Once registered, the triggers are retrieved using `get_triggers` or `get_trigger`.
 
