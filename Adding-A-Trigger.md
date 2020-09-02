@@ -53,7 +53,7 @@ Inside your function, you can do any calculations or tests needed to decide when
 ```js
 (function ($) {
     $.extend($.fn.popmake.triggers, {
-        auto_open: function (settings) {
+        auto_open: function (settings) { // This key must match the key used when registering the trigger.
             var $popup = PUM.getPopup(this); // Retrieve this popup.
 
             // Set a delayed open.
