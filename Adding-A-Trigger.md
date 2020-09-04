@@ -56,6 +56,11 @@ Inside your function, you can do any calculations or tests needed to decide when
         auto_open: function (settings) { // This key must match the key used when registering the trigger.
             var $popup = PUM.getPopup(this); // Retrieve this popup.
 
+            // Merge in defaults, in case some of the settings are missing.
+            settings = $.extend({
+                delay: 0,
+            }, settings);
+
             // Set a delayed open.
             setTimeout(function () {
 
