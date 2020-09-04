@@ -18,3 +18,4 @@ If you are looking to extend or build upon Popup Maker, here are some recommende
 1. [Popup Maker jQuery API](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-jQuery-API)
 2. [Adding An Alert](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-An-Alert)
 3. [Logging To The Debug Log](https://github.com/PopupMaker/Popup-Maker/wiki/Logging-To-The-Debug-Log)
+4. [Adding A Trigger](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Trigger)
