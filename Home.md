@@ -7,6 +7,7 @@ If you are looking to do any development on Popup Maker itself or test with the 
 1. [Setting up your local environment](https://github.com/PopupMaker/Popup-Maker/wiki/Setting-up-your-local-environment)
 2. [Review Popup Maker's gulp tasks](https://github.com/PopupMaker/Popup-Maker/wiki/Gulp-Tasks)
 3. [Review our contributing guidelines to learn about our commit style and how we handle issues and PRs](https://github.com/PopupMaker/Popup-Maker/blob/master/.github/CONTRIBUTING.md)
+4. [Integration and Unit Tests](https://github.com/PopupMaker/Popup-Maker/wiki/Integration-and-Unit-Tests)
 
 From there, we have guides for setting up linting and other tasks within specific IDE's:
 1. [Setting Up Your PHPStorm Environment](https://github.com/PopupMaker/Popup-Maker/wiki/Setting-Up-Your-PHPStorm-Environment)
