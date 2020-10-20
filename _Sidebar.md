@@ -5,6 +5,7 @@
     * [Setting up your local environment](https://github.com/PopupMaker/Popup-Maker/wiki/Setting-up-your-local-environment)
         * [Setting Up Your PHPStorm Environment](https://github.com/PopupMaker/Popup-Maker/wiki/Setting-Up-Your-PHPStorm-Environment)
     * [Gulp Tasks](https://github.com/PopupMaker/Popup-Maker/wiki/Gulp-Tasks)
+    * [Integration and Unit Tests](https://github.com/PopupMaker/Popup-Maker/wiki/Integration-and-Unit-Tests)
 * How Popup Maker Works
     * [Alerts](https://github.com/PopupMaker/Popup-Maker/wiki/Alerts)
     * [Logging](https://github.com/PopupMaker/Popup-Maker/wiki/Logging)
