@@ -15,3 +15,4 @@
     * [Adding An Alert](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-An-Alert)
     * [Logging To The Debug Log](https://github.com/PopupMaker/Popup-Maker/wiki/Logging-To-The-Debug-Log)
     * [Adding A Trigger](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Trigger)
+    * [Adding A Condition](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Condition)
