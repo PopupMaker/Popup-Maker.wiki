@@ -90,7 +90,7 @@ Disables all click triggers for a given popup, with optional extra CSS selectors
 PUM.disableClickTriggers(123, {extra_selectors: '#custom-selector'}) // 
 ```
 
-## Methods
+## jQuery Methods
 
 ### open
 Open a popup, with an optional callback function.
@@ -123,31 +123,22 @@ jQuery('#pum-123').popmake('animate', style, callback);
 ```
 
 ## Access Settings
-All of a popup's public settings are stored in the `data-popmake` attribute. This can be accessed using jQuery's .data() function.
-```javascript
-// Get the settings for a specific popup.
-var settings = jQuery('#pum-123').data('popmake');
+All of a popup's public settings are stored in the `pum_vars.popups` global, organized by ID.  `data-popmake` attribute.
 
-// Or if in one of our events you can use
-var settings = jQuery(this).data('popmake');
+```javascript
+// Get the settings from our global API.
+PUM.getSettings(123);
+
+// Get specific settings from global API.
+PUM.getSetting(123, 'triggers', []);
 ```
 
-All admin settings are stored in the meta key.
+All admin settings are stored in the snake_case format, such as `position_left`.
 ```javascript
 // The id of the popup. Useful for checking if a certain popup is loading to attach settings.
-settings.id;
+settings.id
 
-// Contains all the close settings.
-settings.meta.close;
-
-// Contains all display settings.
-settings.meta.display;
-
-// Whether Esc Press is checked on Close Options.
-settings.meta.close.esc_press;
-
-// The selected size.
-settings.meta.display.size;
+settings.slug
 ```
 	
 ## Events
