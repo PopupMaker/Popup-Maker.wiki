@@ -3,7 +3,7 @@ Each popup is initialized separately already during page load. The following met
 
 ## Global Functions
 
-### PUM.getPopup
+### PUM.getPopup: function (el)
 Returns a valid popup even if you pass in a child of that popup.
 ```javascript
 PUM.getPopup(123); // Returns the popup with ID #123.
@@ -11,22 +11,83 @@ PUM.getPopup('#pum-123'); // Returns popup with ID 123.
 PUM.getPopup('#my-popup-form'); // Returns the parent popup of your form, or false if the form isn't in a popup.
 ```
 
-### PUM.open
+### PUM.open: function (el, callback)
 Will open a popup with an ID # of 123.
 ```javascript
 PUM.open(123)
 ```
 
-### PUM.close
+### PUM.close: function (el, callback)
 Will close a popup with an ID # of 123.
 ```javascript
 PUM.close(123)
 ```
 
-### PUM.clearcookies
+### PUM.clearcookies: function (el)
 Clears any Cookies attached to the popup with an ID # of 123.
 ```javascript
 PUM.clearCookies(123)
+```
+
+### PUM.preventOpen: function (el)
+Used to prevent any further attempts of a particular popup to open for the current page load.
+```javascript
+PUM.preventOpen(123)
+```
+
+### PUM.getSettings: function (el)
+Get a JavaScript object containing the given popup's settings.
+```javascript
+PUM.getSettings(123)
+```
+
+### PUM.getSetting: function (el, key, _default)
+Get a setting for specified popup by key. Optionally provide a default value.
+```javascript
+PUM.getSetting(123, 'location', 'bottom center')
+```
+
+### PUM.checkConditions: function (el)
+Returns true or false based on popups targeting conditions.
+```javascript
+PUM.checkConditions(123)
+```
+
+### PUM.getCookie: function (cookie_name)
+Get a cookie by name.
+```javascript
+PUM.getCookie('pum-123')
+```
+
+### PUM.setCookie: function (el, settings)
+Set a cookie by name with optional expiration and path.
+- Expiration uses PHP strtotime format prefixed by +.
+```javascript
+PUM.setCookie(123, {expires: "+1 week", path: "/"})
+```
+
+### PUM.clearCookie: function (cookie_name, callback)
+Clear a cookie by name with an optional callback.
+```javascript
+PUM.clearCookie('pum-123')
+```
+
+### PUM.clearCookies: function (el, callback)
+Clear all cookies for a given popup.
+```javascript
+PUM.clearCookies(123)
+```
+
+### PUM.getClickTriggerSelector: function (el, trigger_settings)
+Returns a valid CSS click trigger selector for all of popup #123's click triggers.
+```javascript
+PUM.getClickTriggerSelector(123, {extra_selectors: '#custom-selector'}) // 
+```
+
+### PUM.disableClickTriggers: function (el, trigger_settings)
+Disables all click triggers for a given popup, with optional extra CSS selectors.
+```javascript
+PUM.disableClickTriggers(123, {extra_selectors: '#custom-selector'}) // 
 ```
 
 ## Methods
