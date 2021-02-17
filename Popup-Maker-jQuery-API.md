@@ -6,7 +6,8 @@ Each popup is initialized separately already during page load. The following met
 ### PUM.getPopup
 Returns a valid popup even if you pass in a child of that popup.
 ```javascript
-PUM.getPopup('#pum-1');
+PUM.getPopup(123); // Returns the popup with ID #123.
+PUM.getPopup('#pum-1'); // Returns popup with ID 1.
 PUM.getPopup('#my-popup-form'); // Returns the parent popup of your form, or false if the form isn't in a popup.
 ```
 
