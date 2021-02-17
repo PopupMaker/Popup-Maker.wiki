@@ -1,5 +1,5 @@
 ## General Information
-Each popup is initialized separately already during page load. The following methods are used by using the popups id for the selector. All examples use ID #1.
+Each popup is initialized separately already during page load. The following methods are used by using the popups id for the selector. All examples use ID #123.
 
 ## Global Functions
 
@@ -7,26 +7,26 @@ Each popup is initialized separately already during page load. The following met
 Returns a valid popup even if you pass in a child of that popup.
 ```javascript
 PUM.getPopup(123); // Returns the popup with ID #123.
-PUM.getPopup('#pum-1'); // Returns popup with ID 1.
+PUM.getPopup('#pum-123'); // Returns popup with ID 123.
 PUM.getPopup('#my-popup-form'); // Returns the parent popup of your form, or false if the form isn't in a popup.
 ```
 
 ### PUM.open
-Will open a popup with an ID # of 1.
+Will open a popup with an ID # of 123.
 ```javascript
-PUM.open(1)
+PUM.open(123)
 ```
 
 ### PUM.close
-Will close a popup with an ID # of 1.
+Will close a popup with an ID # of 123.
 ```javascript
-PUM.close(1)
+PUM.close(123)
 ```
 
 ### PUM.clearcookies
-Clears any Cookies attached to the popup with an ID # of 1.
+Clears any Cookies attached to the popup with an ID # of 123.
 ```javascript
-PUM.clearCookies(1)
+PUM.clearCookies(123)
 ```
 
 ## Methods
@@ -34,38 +34,38 @@ PUM.clearCookies(1)
 ### open
 Open a popup, with an optional callback function.
 ```javascript
-jQuery('#pum-1').popmake('open', callback);
+jQuery('#pum-123').popmake('open', callback);
 ```
 
 ### close
 Close a popup
 ```javascript
-jQuery('#pum-1').popmake('close');
+jQuery('#pum-123').popmake('close');
 ```
 
 ### reposition
 Reposition a popup to its starting location in the window, with an optional callback function.
 ```javascript
-jQuery('#pum-1').popmake('reposition', callback);
+jQuery('#pum-123').popmake('reposition', callback);
 ```
 
 ### retheme
 Retheme a popup, with an optional theme argument override.
 ```javascript
-jQuery('#pum-1').popmake('retheme', theme);
+jQuery('#pum-123').popmake('retheme', theme);
 ```
 
 ### animate
 Animate a popup with style and optional callback.
 ```javascript
-jQuery('#pum-1').popmake('animate', style, callback);
+jQuery('#pum-123').popmake('animate', style, callback);
 ```
 
 ## Access Settings
 All of a popup's public settings are stored in the `data-popmake` attribute. This can be accessed using jQuery's .data() function.
 ```javascript
 // Get the settings for a specific popup.
-var settings = jQuery('#pum-1').data('popmake');
+var settings = jQuery('#pum-123').data('popmake');
 
 // Or if in one of our events you can use
 var settings = jQuery(this).data('popmake');
