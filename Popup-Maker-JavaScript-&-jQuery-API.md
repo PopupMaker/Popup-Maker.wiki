@@ -1,6 +1,34 @@
 ## General Information
 Each popup is initialized separately already during page load. The following methods are used by using the popups id for the selector. All examples use ID #123.
 
+## Global Functions
+
+### PUM.getPopup
+Returns a valid popup even if you pass in a child of that popup.
+```javascript
+PUM.getPopup(123); // Returns the popup with ID #123.
+PUM.getPopup('#pum-123'); // Returns popup with ID 123.
+PUM.getPopup('#my-popup-form'); // Returns the parent popup of your form, or false if the form isn't in a popup.
+```
+
+### PUM.open
+Will open a popup with an ID # of 123.
+```javascript
+PUM.open(123)
+```
+
+### PUM.close
+Will close a popup with an ID # of 123.
+```javascript
+PUM.close(123)
+```
+
+### PUM.clearcookies
+Clears any Cookies attached to the popup with an ID # of 123.
+```javascript
+PUM.clearCookies(123)
+```
+
 ## Methods
 
 ### open
