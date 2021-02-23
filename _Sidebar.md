@@ -11,7 +11,7 @@
     * [Logging](https://github.com/PopupMaker/Popup-Maker/wiki/Logging)
     * [Triggers](https://github.com/PopupMaker/Popup-Maker/wiki/Triggers)
 * Extending Popup Maker
-    * [Popup Maker JavaScript/jQuery API](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-JavaScript-&-jQuery-API)
+    * [JavaScript / jQuery API](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-JavaScript-&-jQuery-API)
     * [Adding An Alert](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-An-Alert)
     * [Logging To The Debug Log](https://github.com/PopupMaker/Popup-Maker/wiki/Logging-To-The-Debug-Log)
     * [Adding A Trigger](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Trigger)
