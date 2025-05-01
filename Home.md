@@ -25,3 +25,4 @@ If you are looking to extend or build upon Popup Maker, here are some recommende
 3. [Logging To The Debug Log](https://github.com/PopupMaker/Popup-Maker/wiki/Logging-To-The-Debug-Log)
 4. [Adding A Trigger](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Trigger)
 5. [Adding A Condition](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Condition)
+6. [Popup Maker WordPress Hooks](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-WordPress-Hooks)
