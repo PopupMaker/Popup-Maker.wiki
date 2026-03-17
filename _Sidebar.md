@@ -16,3 +16,4 @@
     * [Logging To The Debug Log](https://github.com/PopupMaker/Popup-Maker/wiki/Logging-To-The-Debug-Log)
     * [Adding A Trigger](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Trigger)
     * [Adding A Condition](https://github.com/PopupMaker/Popup-Maker/wiki/Adding-A-Condition)
+    * [Popup Maker WordPress Hooks](https://github.com/PopupMaker/Popup-Maker/wiki/Popup-Maker-WordPress-Hooks)
